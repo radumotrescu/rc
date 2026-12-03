@@ -61,7 +61,7 @@ output * bg /home/radum/Downloads/void_42.png fill
 set $output-primary HDMI-A-1
 set $output-secondary DP-2
 output HDMI-A-1 pos 1440 525 res 2560x1440@119.998Hz
-output DP-2 pos 0 0 res 2560x1440@119.998Hz transform 90
+output DP-2 pos 0 0 res 2560x1440@119.998Hz transform 270
 #output eDP-1 scale 2
 
 set $laptop eDP-1
