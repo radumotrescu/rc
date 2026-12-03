@@ -63,6 +63,7 @@ HIST_STAMPS="dd/mm/yyyy"
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(git vi-mode web-search zoxide zsh-autosuggestions zsh-fzf-history-search)
+export VI_MODE_SET_CURSOR=true
 
 source $ZSH/oh-my-zsh.sh
 
