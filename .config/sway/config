@@ -315,3 +315,9 @@ include /etc/sway/config.d/*
 
 # runit make sure XDG desktop portal is set up correctly
 exec dbus-update-activation-environment DISPLAY I3SOCK SWAYSOCK WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
+
+# xdg portal set-up, inside ~/.config/xdg-desktop-portal/sway-portals.conf
+#[preferred]
+#default=gtk
+#org.freedesktop.impl.portal.ScreenCast=wlr
+#org.freedesktop.impl.portal.Screenshot=wlr
